@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Local runtime data — never published.
+data/*.db
+data/*.db-journal
+demo/*
+!demo/.gitkeep
+reports/*
+!reports/.gitkeep
+
+server.log
+*.log

@@ -16,7 +16,7 @@ Se você encontrar uma vulnerabilidade de segurança neste projeto, por
 favor **não abra uma issue pública**. Use a aba "Security" do repositório
 no GitHub ("Report a vulnerability") para abrir um aviso privado, ou entre
 em contato diretamente com o autor pelo e-mail listado no perfil do GitHub
-[@alucarddocaps](https://github.com/alucarddocaps).
+[@luizhm-code](https://github.com/luizhm-code).
 
 Ao reportar, inclua:
 

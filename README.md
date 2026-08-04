@@ -147,7 +147,7 @@ para o detalhamento completo. Pontos centrais:
 ## Instalação (PowerShell)
 
 ```powershell
-git clone https://github.com/alucarddocaps/endpoint-integrity-monitor.git
+git clone https://github.com/luizhm-code/endpoint-integrity-monitor.git
 cd endpoint-integrity-monitor
 
 python -m venv .venv
@@ -257,8 +257,8 @@ para estudar a arquitetura, os testes e as decisões de segurança antes de
 apresentá-lo tecnicamente.
 
 Outros projetos técnicos do mesmo autor:
-[helpdesk-ticket-triage](https://github.com/alucarddocaps/helpdesk-ticket-triage),
-[windows-workstation-diagnostic](https://github.com/alucarddocaps/windows-workstation-diagnostic).
+[helpdesk-ticket-triage](https://github.com/luizhm-code/helpdesk-ticket-triage),
+[windows-workstation-diagnostic](https://github.com/luizhm-code/windows-workstation-diagnostic).
 
 ## Licença
 

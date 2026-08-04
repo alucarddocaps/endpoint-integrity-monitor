@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Relatório de varredura — Scan #1</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; margin: 2rem; color: #1a1a1a; background: #fff; }
+  h1 { font-size: 1.4rem; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; font-size: 0.9rem; }
+  th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  .meta { margin-bottom: 1.5rem; }
+  .level-attention_required { background: #fde2e2; }
+  .level-warning { background: #fdf3d1; }
+  .level-information { background: #e6f0fb; }
+</style>
+</head>
+<body>
+<h1>Endpoint Integrity Monitor — Relatório de varredura</h1>
+<div class="meta">
+<p><strong>Scan:</strong> #1 &nbsp; <strong>Baseline:</strong> #1
+&nbsp; <strong>Raiz monitorada:</strong> Demo (dados sintéticos)</p>
+<p><strong>Iniciado (UTC):</strong> 2026-08-04T00:37:57.772653+00:00 &nbsp;
+<strong>Concluído (UTC):</strong> 2026-08-04T00:37:57.795775+00:00 &nbsp;
+<strong>Baseline aceita em:</strong> -</p>
+<p><strong>Resumo:</strong> 1 adicionados, 1 modificados,
+1 removidos, 0 inacessíveis</p>
+<p><strong>Relatório gerado em (UTC):</strong> 2026-08-04T00:37:59.646113+00:00</p>
+</div>
+
+<h2>Alertas (1)</h2>
+<table>
+<thead><tr><th>Nível</th><th>Regra</th><th>Motivo</th><th>Arquivos relacionados</th>
+<th>Eventos relacionados</th><th>Limitação</th></tr></thead>
+<tbody><tr class='level-warning'><td>Aviso</td><td>executable_shaped_file_added</td><td>1 novo(s) arquivo(s) com extensão de formato executável (ex.: .exe, .dll, .ps1) apareceram na raiz monitorada entre 2026-08-04T00:37:57.772653+00:00 e 2026-08-04T00:37:57.795775+00:00. Esta é uma heurística de extensão de nome de arquivo, não uma análise de conteúdo — não significa que o arquivo é malicioso, apenas que é um tipo de arquivo que vale uma checagem manual.</td><td>config/new_tool.ps1</td><td>-</td><td>Detectado apenas pela extensão do arquivo; o conteúdo não foi analisado.</td></tr></tbody>
+</table>
+
+<h2>Alterações de arquivos (3)</h2>
+<table>
+<thead><tr><th>Tipo</th><th>Caminho relativo</th><th>SHA-256 anterior</th><th>SHA-256 novo</th>
+<th>Detectado em (UTC)</th><th>Detalhe</th></tr></thead>
+<tbody><tr><td>added</td><td>config/new_tool.ps1</td><td>-</td><td>024d2a63f52b325840520832b41ad54d265cb849350f757d094640ada889adfd</td><td>2026-08-04T00:37:57.795775+00:00</td><td>-</td></tr><tr><td>deleted</td><td>data/sample.csv</td><td>38e58d9c3cd2615c68700218a84039fa38fded47593031ce115e62c931100f70</td><td>-</td><td>2026-08-04T00:37:57.795775+00:00</td><td>-</td></tr><tr><td>modified</td><td>readme.txt</td><td>bd6cb8152a8eb54281f665d37b503ccb8d51b3576540b1af40a335520989b2b8</td><td>d1e714575ef703d58322ee26d1f004f911b3b1a77e5e2d37279b033b60914ba7</td><td>2026-08-04T00:37:57.795775+00:00</td><td>-</td></tr></tbody>
+</table>
+
+<h2>Eventos do Windows no período do scan (0)</h2>
+<table>
+<thead><tr><th>Log</th><th>ID</th><th>Criado em (UTC)</th><th>Nível</th><th>Provedor</th><th>Resumo</th></tr></thead>
+<tbody><tr><td colspan='6'>Nenhum evento coletado, ou coleta indisponível para os logs configurados.</td></tr></tbody>
+</table>
+</body>
+</html>
